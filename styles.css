@@ -1,0 +1,198 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --blue100: hsl(225, 100%, 94%);
+  --blue700: hsl(245, 75%, 52%);
+  --blue700-hover: hsl(245, 83%, 68%);
+  --blue50: hsl(225, 100%, 98%);
+  --gray600: hsl(224, 23%, 55%);
+  --blue950: hsl(223, 47%, 23%);
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--blue100);
+  background-image: url(./images/pattern-background-mobile.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+  font-family: "Red Hat Display", sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1.5rem;
+}
+
+main {
+  width: 100%;
+  max-width: 28.125rem;
+  background-color: white;
+  border-radius: 1.25rem;
+  overflow: hidden;
+  box-shadow: 0 1.25rem 2.5rem -0.5rem hsla(245, 75%, 52%, 0.15);
+}
+
+main > img {
+  width: 100%;
+  display: block;
+}
+
+.card-content {
+  padding: 2rem 1.5rem;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+}
+
+.title {
+  font-size: 1.375rem;
+  font-weight: 900;
+  line-height: 135%;
+  color: var(--blue950);
+}
+
+.description {
+  font-size: 0.9375rem;
+  line-height: 165%;
+  color: var(--gray600);
+  font-weight: 500;
+}
+
+.plan {
+  margin: 1.5rem 0;
+  padding: 1rem;
+  background-color: var(--blue50);
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.plan img {
+  width: 3rem;
+  height: 3rem;
+  flex-shrink: 0;
+}
+
+.plan-info h2 {
+  font-size: 0.9375rem;
+  font-weight: 900;
+  line-height: 135%;
+  color: var(--blue950);
+}
+
+.price {
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 135%;
+  color: var(--gray600);
+  margin-top: 0.25rem;
+}
+
+.change-btn {
+  margin-left: auto;
+  color: var(--blue700);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  text-decoration: underline;
+  transition: color 0.2s ease;
+}
+
+.change-btn:hover {
+  color: var(--blue700-hover);
+  text-decoration: none;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 0.9375rem;
+  background-color: var(--blue700);
+  color: white;
+  border: none;
+  border-radius: 0.6875rem;
+  font-family: inherit;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 1.25rem 1.25rem hsla(245, 75%, 52%, 0.19);
+  transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--blue700-hover);
+}
+
+.btn-cancel {
+  color: var(--gray600);
+  text-decoration: none;
+  font-size: 0.9375rem;
+  font-weight: 900;
+  transition: color 0.2s ease;
+}
+
+.btn-cancel:hover {
+  color: var(--blue950);
+}
+
+.attribution {
+  margin-top: 1.5rem;
+  font-size: 0.75rem;
+  text-align: center;
+  color: var(--blue950);
+}
+
+.attribution a {
+  color: var(--blue700);
+}
+
+@media (min-width: 48rem) {
+  body {
+    background-image: url(./images/pattern-background-desktop.svg);
+  }
+
+  .card-content {
+    padding: 2.8125rem 3rem 3rem;
+  }
+
+  .title {
+    font-size: 1.75rem;
+  }
+
+  .description {
+    font-size: 1rem;
+  }
+
+  .plan {
+    margin: 1.25rem 0 2rem;
+    padding: 1.5rem;
+  }
+
+  .plan-info h2,
+  .price {
+    font-size: 1rem;
+  }
+
+  .change-btn {
+    font-size: 0.875rem;
+  }
+
+  .actions {
+    gap: 2rem;
+  }
+}
